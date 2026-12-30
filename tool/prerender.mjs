@@ -41,6 +41,12 @@ const routes = [
     image: '/og/pixel-wrangler.jpg',
   },
   {
+    path: 'memorio',
+    title: 'Memorio — a daily brain workout in tactile 3D',
+    description:
+      'Classic card memory rebuilt as a tactile 3D tabletop: chain streaks, tear sealed foil packs to grow your deck, and bend the round with subtle tricks. Coming soon to Google Play.',
+  },
+  {
     path: 'ore-to-orbit',
     title: 'Ore to Orbit — mine a flat world, build a rocket out of shapes',
     description:
@@ -155,6 +161,7 @@ const policies = {
   listkeeper: 'privacy-policy-listkeeper-en.html',
   'what-are-the-odds': 'privacy-policy-whataretheodds-en.html',
   'pixel-wrangler': 'privacy-policy-pixelwrangler-en.html',
+  memorio: 'privacy-policy-memorio-en.html',
   'ore-to-orbit': null,
 };
 

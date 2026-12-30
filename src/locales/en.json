@@ -124,5 +124,17 @@
       "Actionable push notifications that mark a task done right from the alert",
       "Self-hosted with one Docker command — your data stays on your own server"
     ]
+  },
+  "memorio": {
+    "tagline": "A daily brain workout disguised as a gorgeous 3D card game.",
+    "description": "Classic card memory, rebuilt as a tactile 3D tabletop. Flip beautifully illustrated cards, chain streak multipliers, and swipe open sealed foil packs between rounds to grow your deck with real card types — gold foil, holographic, etched obsidian, prismatic. When a round bites back, leave a hairline tell in the corner or lift one to peek — but push a worn card too far and it splits cleanly in half. Eight escalating rounds with rotating boss rules, a 39-card trophy binder, and eight quirky bobblehead personas who each bend the rules a different way.",
+    "features": [
+      "Eight escalating rounds up to the 6×6 Midnight Vault, with rotating boss rules",
+      "Swipe-to-tear 3D foil packs that permanently grow your deck",
+      "Mark, peek, flash and ping — subtle tricks with a real cost: card ruin",
+      "8 unlockable bobblehead personas, each changing the rules of a run",
+      "A 39-card trophy binder, plus hats, eyewear and finishes to dress them",
+      "Plays fully offline — no account, no forced ads, no timers"
+    ]
   }
 }

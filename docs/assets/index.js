@@ -9151,6 +9151,7 @@ const oretoorbit$1 = { "tagline": "Mine a flat world. Build a rocket out of shap
 const footer$1 = { "blurb": "Independent developer building small, focused apps and games for Android.", "projects": "Projects", "elsewhere": "Elsewhere", "privacyNote": "Privacy policies are linked from each project page." };
 const notFound$1 = { "message": "That page doesn't exist — it may have been renamed or moved.", "back": "Back home" };
 const homepool$1 = { "tagline": "Track your pool. Never guess when it's due.", "description": "homepool is a self-hosted pool and spa maintenance tracker: log water measurements and treatments, get sanitizer-aware target ranges and dosing advice, and see it all from a clean dashboard — your data never leaves your own server. A first-class Home Assistant integration brings your readings and maintenance schedule into your existing smart home, with actionable push notifications when something's due.", "features": ["Water status board with ideal ranges and dosing advice per parameter", "Configurable maintenance schedule — backwash, filter checks, and anything else you track", "Home Assistant integration with a purpose-built Lovelace card", "Actionable push notifications that mark a task done right from the alert", "Self-hosted with one Docker command — your data stays on your own server"] };
+const memorio$1 = { "tagline": "A daily brain workout disguised as a gorgeous 3D card game.", "description": "Classic card memory, rebuilt as a tactile 3D tabletop. Flip beautifully illustrated cards, chain streak multipliers, and swipe open sealed foil packs between rounds to grow your deck with real card types — gold foil, holographic, etched obsidian, prismatic. When a round bites back, leave a hairline tell in the corner or lift one to peek — but push a worn card too far and it splits cleanly in half. Eight escalating rounds with rotating boss rules, a 39-card trophy binder, and eight quirky bobblehead personas who each bend the rules a different way.", "features": ["Eight escalating rounds up to the 6×6 Midnight Vault, with rotating boss rules", "Swipe-to-tear 3D foil packs that permanently grow your deck", "Mark, peek, flash and ping — subtle tricks with a real cost: card ruin", "8 unlockable bobblehead personas, each changing the rules of a run", "A 39-card trophy binder, plus hats, eyewear and finishes to dress them", "Plays fully offline — no account, no forced ads, no timers"] };
 const enTranslations = {
   nav: nav$1,
   home: home$1,
@@ -9162,7 +9163,8 @@ const enTranslations = {
   oretoorbit: oretoorbit$1,
   footer: footer$1,
   notFound: notFound$1,
-  homepool: homepool$1
+  homepool: homepool$1,
+  memorio: memorio$1
 };
 const nav = { "home": "Accueil", "github": "GitHub", "toggleTheme": "Changer de thème", "toggleLanguage": "Changer de langue", "languageTo": "Basculer vers English", "languageCurrent": "Langue actuelle : français", "toggleMenu": "Ouvrir le menu", "skipToContent": "Aller au contenu" };
 const home = { "role": "Développeur indépendant", "greeting": "Bonjour, je suis", "statement": "Je conçois de petites applications et de petits jeux Android — ceux qui font une seule chose, bien, sans vous encombrer. Tout ici est conçu, programmé et publié en solo.", "seeProjects": "Voir les projets", "projects": "Projets", "shipped": "en chantier", "support": "Soutenir le travail", "supportDesc": "Chaque application ici est développée en solo. Un café finance la suivante.", "supportCta": "Ko-fi" };
@@ -9175,6 +9177,7 @@ const oretoorbit = { "tagline": "Minez un monde plat. Bâtissez une fusée en fo
 const footer = { "blurb": "Développeur indépendant créant de petites applications et de petits jeux pour Android.", "projects": "Projets", "elsewhere": "Ailleurs", "privacyNote": "Les politiques de confidentialité sont liées depuis chaque page de projet." };
 const notFound = { "message": "Cette page n'existe pas — elle a peut-être été renommée ou déplacée.", "back": "Retour à l'accueil" };
 const homepool = { "tagline": "Suivez votre piscine. Ne devinez plus quand agir.", "description": "homepool est un suivi de l'entretien de piscine et de spa auto-hébergé : enregistrez vos mesures d'eau et vos traitements, obtenez des plages cibles adaptées à votre désinfectant et des conseils de dosage, et voyez tout depuis un tableau de bord clair — vos données ne quittent jamais votre propre serveur. Une intégration Home Assistant de premier ordre apporte vos relevés et votre calendrier d'entretien dans votre maison intelligente, avec des notifications interactives quand quelque chose est dû.", "features": ["Tableau d'état de l'eau avec plages idéales et conseils de dosage par paramètre", "Calendrier d'entretien configurable — lavage à contre-courant, vérifications de filtre, et tout ce que vous suivez", "Intégration Home Assistant avec une carte Lovelace dédiée", "Notifications interactives qui marquent une tâche comme terminée directement depuis l'alerte", "Auto-hébergé avec une seule commande Docker — vos données restent sur votre propre serveur"] };
+const memorio = { "tagline": "Un vrai entraînement quotidien, déguisé en superbe jeu de cartes 3D.", "description": "Le jeu de mémoire classique, réinventé en 3D tactile. Retourne de superbes cartes illustrées sur une table vivante, enchaîne les multiplicateurs de séries et déchire des paquets scellés entre les rondes pour agrandir ton jeu avec de vraies cartes — feuille d'or, holographique, obsidienne gravée, prismatique. Quand une ronde se cabre, laisse un discret repère au coin d'une carte ou zyeute sans risque — mais force trop sur une carte usée et elle se fend en deux. Huit rondes évolutives aux règles de boss changeantes, un cartable de 39 cartes et huit bobbleheads farfelus qui tordent chacun les règles à leur façon.", "features": ["Huit rondes évolutives jusqu'à la Voûte de minuit 6×6, avec des règles de boss qui tournent", "Des paquets 3D à déchirer qui agrandissent ton jeu pour de bon", "Marquer, zyeuter, éclair et ping — des trucs subtils au prix réel : la carte scrappée", "8 bobbleheads déblocables, chacun changeant les règles d'une partie", "Un cartable de 39 cartes, plus chapeaux, lunettes et finis pour les habiller", "Fonctionne entièrement hors ligne — sans compte, sans pub forcée, sans minuterie"] };
 const frCATranslations = {
   nav,
   home,
@@ -9186,7 +9189,8 @@ const frCATranslations = {
   oretoorbit,
   footer,
   notFound,
-  homepool
+  homepool,
+  memorio
 };
 const translations = {
   "en": enTranslations,
@@ -9367,11 +9371,22 @@ const createLucideIcon = (iconName, iconNode) => {
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
  */
-const __iconNode$g = [
+const __iconNode$h = [
   ["path", { d: "m12 19-7-7 7-7", key: "1l729n" }],
   ["path", { d: "M19 12H5", key: "x3x0zl" }]
 ];
-const ArrowLeft = createLucideIcon("arrow-left", __iconNode$g);
+const ArrowLeft = createLucideIcon("arrow-left", __iconNode$h);
+/**
+ * @license lucide-react v0.535.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$g = [
+  ["path", { d: "M5 12h14", key: "1ays0h" }],
+  ["path", { d: "m12 5 7 7-7 7", key: "xquz4c" }]
+];
+const ArrowRight = createLucideIcon("arrow-right", __iconNode$g);
 /**
  * @license lucide-react v0.535.0 - ISC
  *
@@ -9379,17 +9394,6 @@ const ArrowLeft = createLucideIcon("arrow-left", __iconNode$g);
  * See the LICENSE file in the root directory of this source tree.
  */
 const __iconNode$f = [
-  ["path", { d: "M5 12h14", key: "1ays0h" }],
-  ["path", { d: "m12 5 7 7-7 7", key: "xquz4c" }]
-];
-const ArrowRight = createLucideIcon("arrow-right", __iconNode$f);
-/**
- * @license lucide-react v0.535.0 - ISC
- *
- * This source code is licensed under the ISC license.
- * See the LICENSE file in the root directory of this source tree.
- */
-const __iconNode$e = [
   [
     "path",
     {
@@ -9421,7 +9425,24 @@ const __iconNode$e = [
   ["path", { d: "m12 8 4.74-2.85", key: "3rx089" }],
   ["path", { d: "M12 13.5V8", key: "1io7kd" }]
 ];
-const Boxes = createLucideIcon("boxes", __iconNode$e);
+const Boxes = createLucideIcon("boxes", __iconNode$f);
+/**
+ * @license lucide-react v0.535.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */
+const __iconNode$e = [
+  ["path", { d: "M12 18V5", key: "adv99a" }],
+  ["path", { d: "M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4", key: "1e3is1" }],
+  ["path", { d: "M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5", key: "1gqd8o" }],
+  ["path", { d: "M17.997 5.125a4 4 0 0 1 2.526 5.77", key: "iwvgf7" }],
+  ["path", { d: "M18 18a4 4 0 0 0 2-7.464", key: "efp6ie" }],
+  ["path", { d: "M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517", key: "1gq6am" }],
+  ["path", { d: "M6 18a4 4 0 0 1-2-7.464", key: "k1g0md" }],
+  ["path", { d: "M6.003 5.125a4 4 0 0 0-2.526 5.77", key: "q97ue3" }]
+];
+const Brain = createLucideIcon("brain", __iconNode$e);
 /**
  * @license lucide-react v0.535.0 - ISC
  *
@@ -9869,6 +9890,31 @@ const projects = [
       "/screenshots/pixel-wrangler/04-corrupted.webp",
       "/screenshots/pixel-wrangler/05-run-over.webp",
       "/screenshots/pixel-wrangler/06-main-menu.webp"
+    ]
+  },
+  {
+    id: "memorio",
+    slug: "memorio",
+    title: "Memorio",
+    icon: Brain,
+    status: "soon",
+    accentVar: "--accent-memorio",
+    platform: "Android",
+    engine: "Godot 4",
+    // Keep null until the Production listing actually resolves — StatusPill
+    // renders a live Play badge, and we never ship a badge that 404s.
+    playUrl: null,
+    // The policy must be live before the Play Console review asks for it,
+    // so it ships ahead of the listing itself.
+    privacyUrl: "/privacy-policy-memorio-en.html",
+    logoSrc: "/logos/memorio.png",
+    // Table first because it answers "what is this" in one glance; the pack
+    // tear second because swipe-to-tear is the signature interaction;
+    // bobbleheads third because they sell the collection hook.
+    screenshots: [
+      "/screenshots/memorio/01-the-table.webp",
+      "/screenshots/memorio/02-the-pack-tear.webp",
+      "/screenshots/memorio/03-bobbleheads.webp"
     ]
   },
   {

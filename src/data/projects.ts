@@ -1,5 +1,5 @@
 import React from 'react';
-import { ListChecks, Boxes, Dices, Rocket, Waves, type LucideIcon } from 'lucide-react';
+import { ListChecks, Boxes, Brain, Dices, Rocket, Waves, type LucideIcon } from 'lucide-react';
 import OreToOrbitTeaser from '../components/OreToOrbitTeaser';
 
 /** Drives the release badge, and whether a Play link is rendered at all.
@@ -113,6 +113,31 @@ export const projects: Project[] = [
       '/screenshots/pixel-wrangler/04-corrupted.webp',
       '/screenshots/pixel-wrangler/05-run-over.webp',
       '/screenshots/pixel-wrangler/06-main-menu.webp',
+    ],
+  },
+  {
+    id: 'memorio',
+    slug: 'memorio',
+    title: 'Memorio',
+    icon: Brain,
+    status: 'soon',
+    accentVar: '--accent-memorio',
+    platform: 'Android',
+    engine: 'Godot 4',
+    // Keep null until the Production listing actually resolves — StatusPill
+    // renders a live Play badge, and we never ship a badge that 404s.
+    playUrl: null,
+    // The policy must be live before the Play Console review asks for it,
+    // so it ships ahead of the listing itself.
+    privacyUrl: '/privacy-policy-memorio-en.html',
+    logoSrc: '/logos/memorio.png',
+    // Table first because it answers "what is this" in one glance; the pack
+    // tear second because swipe-to-tear is the signature interaction;
+    // bobbleheads third because they sell the collection hook.
+    screenshots: [
+      '/screenshots/memorio/01-the-table.webp',
+      '/screenshots/memorio/02-the-pack-tear.webp',
+      '/screenshots/memorio/03-bobbleheads.webp',
     ],
   },
   {

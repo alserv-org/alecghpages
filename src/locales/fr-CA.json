@@ -124,5 +124,17 @@
       "Notifications interactives qui marquent une tâche comme terminée directement depuis l'alerte",
       "Auto-hébergé avec une seule commande Docker — vos données restent sur votre propre serveur"
     ]
+  },
+  "memorio": {
+    "tagline": "Un vrai entraînement quotidien, déguisé en superbe jeu de cartes 3D.",
+    "description": "Le jeu de mémoire classique, réinventé en 3D tactile. Retourne de superbes cartes illustrées sur une table vivante, enchaîne les multiplicateurs de séries et déchire des paquets scellés entre les rondes pour agrandir ton jeu avec de vraies cartes — feuille d'or, holographique, obsidienne gravée, prismatique. Quand une ronde se cabre, laisse un discret repère au coin d'une carte ou zyeute sans risque — mais force trop sur une carte usée et elle se fend en deux. Huit rondes évolutives aux règles de boss changeantes, un cartable de 39 cartes et huit bobbleheads farfelus qui tordent chacun les règles à leur façon.",
+    "features": [
+      "Huit rondes évolutives jusqu'à la Voûte de minuit 6×6, avec des règles de boss qui tournent",
+      "Des paquets 3D à déchirer qui agrandissent ton jeu pour de bon",
+      "Marquer, zyeuter, éclair et ping — des trucs subtils au prix réel : la carte scrappée",
+      "8 bobbleheads déblocables, chacun changeant les règles d'une partie",
+      "Un cartable de 39 cartes, plus chapeaux, lunettes et finis pour les habiller",
+      "Fonctionne entièrement hors ligne — sans compte, sans pub forcée, sans minuterie"
+    ]
   }
 }
