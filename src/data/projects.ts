@@ -148,9 +148,9 @@ export const projects: Project[] = [
     status: 'soon',
     accentVar: '--accent-oretoorbit',
     platform: 'Android',
-    engine: 'LibGDX + Box2D',
+    engine: 'Godot 4',
     playUrl: null,
-    privacyUrl: null,
+    privacyUrl: '/privacy-policy-ore-to-orbit-en.html',
     teaser: OreToOrbitTeaser,
   },
   {

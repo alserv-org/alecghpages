@@ -162,7 +162,7 @@ const policies = {
   'what-are-the-odds': 'privacy-policy-whataretheodds-en.html',
   'pixel-wrangler': 'privacy-policy-pixelwrangler-en.html',
   memorio: 'privacy-policy-memorio-en.html',
-  'ore-to-orbit': null,
+  'ore-to-orbit': 'privacy-policy-ore-to-orbit-en.html',
 };
 
 const onDisk = new Set(
